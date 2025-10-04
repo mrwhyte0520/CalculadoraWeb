@@ -1,0 +1,133 @@
+body{
+    background: linear-gradient(to right,#020024 0, #090979 100%, #00D4FF 100%) ;
+    
+}
+
+.Case{
+    height: 550px;
+    width: 400px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+   
+    border: black 3px solid;
+    background-color: transparent;
+    border-radius: 6%;
+    box-shadow: 0 0 20px blue;
+
+}
+    
+.Pantalla{
+    height: 100px;
+    width: 374px;
+    background-color: white;
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border: black 2.5px solid;
+    font-size: 40px;
+    text-align: right;
+    background-color: transparent;
+    border-radius: 3%;
+    color: white;
+    overflow: auto;
+    scrollbar-width: none;
+   
+   
+
+   
+}
+
+button{
+    height: 65px;
+    width:65px;
+    position: absolute;
+   font-size: 30px;
+   background-color: transparent;
+    border: black 3px solid;
+    box-shadow: 0 0 5px blue;
+    border-radius: 15%;
+    color: white;
+
+}
+
+button[value = "7"]{
+    top: 30%;
+    left: 7.5%;
+}
+button[value = "8"]{
+    top: 30%;
+    left: 26%;
+}
+button[value = "9"]{
+    top: 30%;
+    left: 45%;
+}
+
+button[value ="4"]{
+    top: 43%;
+    left: 7.5%;
+}
+
+button[value="5"]{
+    top: 43%;
+    left: 26%;
+}
+button[value="6"]{
+    top: 43%;
+    left: 45%;
+}
+button[value="1"]{
+    top: 56%;
+    left: 7.5%;
+}
+button[value="2"]{
+    top: 56%;
+    left: 26%;
+}
+button[value="3"]{
+    top: 56%;
+    left: 45%;
+}
+button[value="0"]{
+    top: 69%;
+    left: 7.3%;
+}
+button[value="."]{
+    top: 69%;
+    left: 26%;
+}
+button[value="C"]{
+    top: 69%;
+    left: 45%;
+    color: red;
+}
+button[value="/"]{
+    top: 30%;
+    left: 75%;
+    color:mediumpurple;
+}
+button[value="*"]{
+    top:43%;
+    left: 75%;
+     color:mediumpurple;
+}
+button[value="-"]{
+    top:56%;
+    left: 75%;
+     color:mediumpurple;
+}
+button[value="+"]{
+    top:69%;
+    left: 75%;
+     color:mediumpurple;
+}
+button[value="="]{
+    top:82%;
+    left: 52%;
+    width: 160px;
+    background-color: #0B3D91;
+    color:mediumpurple;
+}
